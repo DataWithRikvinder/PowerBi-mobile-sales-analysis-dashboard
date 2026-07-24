@@ -43,7 +43,7 @@ The dashboard helps analyze mobile sales performance across different brands, ci
 ---
 ## 📷 Dashboard Preview
 
-![Dashboard](Images/Mobile Sales dashboard.png)
+![Dashboard](Mobile%20Sales%20dashboard.png)
 
 ---
 ## 📊 Key Insights
